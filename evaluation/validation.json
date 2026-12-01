@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-01T15:24:10.721887+00:00",
+  "hw4_sha256": "164a9de629e220cbcddaa405f3e08d8d2d85d9ab8c123a0214b54a926e16bbd6",
+  "provided_code_unchanged": true,
+  "offline_points": 55.0,
+  "offline_points_possible": 55,
+  "retrieval_regression_checks": 484,
+  "bm25_query_checks": 60,
+  "all_robustness_checks_pass": true,
+  "current_answers_available": 60,
+  "current_answers_correct": 60,
+  "pending_final_answer_ids": [],
+  "generator_accuracy_complete": true,
+  "evaluation_mode": "online",
+  "preparation_probe_error": "OpenAIConnectionError",
+  "ablation_accuracy_complete": true
+}

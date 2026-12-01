@@ -1,0 +1,15 @@
+# Reflection: What I Still Want to Learn
+
+If everyone has powerful personal AI agents ten years from now, I still want to understand the decisions I make. Getting an answer quickly is useful, but I do not want to become someone who can only pass questions to an agent and accept what comes back. I want to be able to explain why I chose a direction and take responsibility when it turns out badly.
+
+My ambition to become an AI engineer would still matter. In my game-generation project, I kept asking for changes even after the generated games could run: the gameplay was too simple, and passing checks did not necessarily mean the game was enjoyable. That experience makes me interested in the decisions around a system as much as the code itself. A wider hitbox, for example, can make a game easier for the player. Whether that is a mistake depends on the experience we are trying to create. I want to build tools that help people develop their ideas, and I want enough technical understanding to question how those tools judge success.
+
+Outside work, I hope people can count on me to listen and follow through. An agent could help me write a considerate message, but I would still need to notice when a friend needs my time and actually give it. I do not want my relationships to become another set of tasks that I delegate because something else seems more urgent.
+
+One struggle I want to keep is working through a mathematical argument myself. When I study AI, I often need to stop at a particular step and ask why it follows. Reading a complete solution can make the result look obvious without giving me the ability to derive it again. Spending time on that missing step matters to me, even if an agent could finish the whole problem immediately. I also want to keep making creative choices whose results I cannot predict, including choices about what makes a game fun.
+
+Technical knowledge would remain valuable because it helps me test an agent's claims. This homework gives a concrete example: a passage can contain the right financial term and still concern the wrong company or year. I need to examine the evidence before accepting the answer. Communication matters too. If I cannot explain what I want or understand another person's concern, faster implementation will not solve the underlying problem.
+
+If my job title and output became less important, I would judge myself by what I consistently give attention to: the people I care about, the questions I keep pursuing, and the decisions I am prepared to stand behind. I would still want to achieve things. I just would not want a week with fewer completed tasks to feel like a week in which I had less value.
+
+Tomorrow, I can start with one study habit: spend twenty minutes attempting a problem before asking an agent for a solution. After getting help, I can close the explanation and try to reproduce the reasoning. In my projects, I can also write down why I accept or reject a suggested change. That would give me a clearer record of what I actually understood and decided.

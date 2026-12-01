@@ -1,0 +1,116 @@
+{
+  "original": {
+    "questions": 60,
+    "answerable": 46,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "polite_prefix": {
+    "questions": 60,
+    "answerable": 46,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "units_paraphrase": {
+    "questions": 60,
+    "answerable": 46,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "staff_synonym": {
+    "questions": 60,
+    "answerable": 46,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "greater_synonym": {
+    "questions": 60,
+    "answerable": 46,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "lowercase": {
+    "questions": 60,
+    "answerable": 46,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "curly_apostrophes": {
+    "questions": 60,
+    "answerable": 46,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "renamed_companies_and_files": {
+    "questions": 60,
+    "answerable": 46,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "inventory_and_forecast_regressions": {
+    "questions": 4,
+    "answerable": 4,
+    "failures": {
+      "parse": [],
+      "retrieval": [],
+      "false_abstention": [],
+      "false_acceptance": [],
+      "validity": []
+    },
+    "all_passed": true
+  },
+  "bm25_query_multiplicity": {
+    "questions": 60,
+    "queries_with_repeated_tokens": 33,
+    "failures": [],
+    "all_passed": true
+  }
+}

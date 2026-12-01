@@ -1,0 +1,11 @@
+variant,change_from_previous,mode,chunks,table_cells_score,documents_pass,valid_nonempty,parse_fields_accuracy,recall_at_5,answerable_kept,unanswerable_rejected,answer_accuracy,generator_errors,total_seconds
+B0,Naive get_text + recursive splitter + rank_bm25,offline,267,0.0,1.0,1.0,1.0,0.2826086956521739,1.0,0.0,NA,0,0.3213494997471571
+V1,Add explicit table row/column serialization,offline,323,1.0,1.0,1.0,1.0,0.41304347826086957,1.0,0.0,NA,0,0.5082060415297747
+V2,Replace fixed chunks with section-based boundaries,offline,910,1.0,1.0,1.0,1.0,0.21739130434782608,1.0,0.0,NA,0,0.6724371667951345
+V3,Add company/year/section context headers,offline,910,1.0,1.0,1.0,1.0,0.782608695652174,1.0,0.0,NA,0,0.5967865837737918
+V4,Replace BM25 scorer with positive-IDF BM25,offline,910,1.0,1.0,1.0,1.0,0.7391304347826086,1.0,0.0,NA,0,0.6885550823062658
+V5,Add financial token normalization,offline,910,1.0,1.0,1.0,1.0,0.9130434782608695,1.0,0.0,NA,0,0.6329382499679923
+V6,Add parsed company/type/year metadata filtering,offline,910,1.0,1.0,1.0,1.0,0.9347826086956522,1.0,0.7142857142857143,NA,0,0.5824262080714107
+V7,Add requested-field and exact-table boosts,offline,910,1.0,1.0,1.0,1.0,1.0,1.0,0.7142857142857143,NA,0,0.6913384161889553
+V8,Reserve evidence slots for each comparison company,offline,910,1.0,1.0,1.0,1.0,1.0,1.0,0.7142857142857143,NA,0,0.6257524993270636
+V9,Add evidence-support abstention,offline,910,1.0,1.0,1.0,1.0,1.0,1.0,1.0,NA,0,0.8362152082845569

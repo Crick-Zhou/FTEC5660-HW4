@@ -1,0 +1,62 @@
+{
+  "variant": "V7",
+  "change_from_previous": "Add requested-field and exact-table boosts",
+  "chunk_strategy": "structured",
+  "scorer": "student",
+  "enabled_retrieval_options": [
+    "token_normalization",
+    "metadata_filter",
+    "field_boost"
+  ],
+  "mode": "online",
+  "hw4_sha256": "164a9de629e220cbcddaa405f3e08d8d2d85d9ab8c123a0214b54a926e16bbd6",
+  "questions": 60,
+  "documents": 40,
+  "chunks": 910,
+  "max_chunk_chars": 1492,
+  "table_cells_score": 1.0,
+  "documents_pass": 1.0,
+  "valid_nonempty": 1.0,
+  "parse_fields_accuracy": 1.0,
+  "parse_used_in_retrieval": true,
+  "recall_at_5": 1.0,
+  "answerable_kept": 1.0,
+  "unanswerable_rejected": 0.7142857142857143,
+  "answer_accuracy": 1.0,
+  "generator_errors": 0,
+  "index_seconds": 0.47133083269000053,
+  "retrieval_seconds": 0.0984768345952034,
+  "total_seconds": 2.271004792302847,
+  "generator_usage_this_run": {
+    "llm_calls": 4,
+    "llm_input_tokens": 9926,
+    "llm_output_tokens": 16,
+    "cost_usd": 0.0015000000000000005
+  },
+  "cached_answers": 46,
+  "pending_answer_ids": [],
+  "document_problems": {},
+  "retrieval_errors": {},
+  "parsing_errors": {},
+  "generation_errors": {},
+  "retrieval_miss_ids": [],
+  "false_abstention_ids": [],
+  "false_acceptance_ids": [
+    "q019",
+    "q025",
+    "q033",
+    "q039"
+  ],
+  "wrong_answer_ids": [],
+  "points": {
+    "1.1": 8.0,
+    "1.2": 7.0,
+    "2.1": 5.0,
+    "2.2": 10.0,
+    "2.3": 15.0,
+    "3": 7.142857142857144,
+    "4": 20.0
+  },
+  "offline_points_out_of_55": 52.142857142857146,
+  "task_1_to_4_points_out_of_75": 72.14285714285714
+}
